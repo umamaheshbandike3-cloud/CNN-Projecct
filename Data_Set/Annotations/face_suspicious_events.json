@@ -1,0 +1,16 @@
+[
+    {
+        "event": "Face Missing",
+        "start_time": 0.0,
+        "end_time": 3.5,
+        "duration": 3.5,
+        "risk": "Medium"
+    },
+    {
+        "event": "Face Missing",
+        "start_time": 59.0,
+        "end_time": 71.5,
+        "duration": 12.5,
+        "risk": "High"
+    }
+]

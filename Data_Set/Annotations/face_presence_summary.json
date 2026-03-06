@@ -1,0 +1,26 @@
+[
+    {
+        "status": "Absent",
+        "start_time": 0.0,
+        "end_time": 3.5,
+        "duration": 3.5
+    },
+    {
+        "status": "Present",
+        "start_time": 3.5,
+        "end_time": 59.0,
+        "duration": 55.5
+    },
+    {
+        "status": "Absent",
+        "start_time": 59.0,
+        "end_time": 71.5,
+        "duration": 12.5
+    },
+    {
+        "status": "Present",
+        "start_time": 71.5,
+        "end_time": 115.5,
+        "duration": 44.0
+    }
+]

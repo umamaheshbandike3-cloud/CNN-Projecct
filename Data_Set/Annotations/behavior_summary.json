@@ -1,0 +1,9 @@
+{
+    "total_score": 622,
+    "risk_level": "HIGH",
+    "event_breakdown": {
+        "face_missing_events": 2,
+        "multiple_persons_events": 108,
+        "forbidden_frames": 26
+    }
+}
